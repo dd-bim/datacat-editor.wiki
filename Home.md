@@ -1,12 +1,12 @@
-Anleitung Datacat
+# Anleitung Datacat
 
 
-1.	Allgemeines
+## 1.	Allgemeines
  
 Datacat dient zum strukturierten Abbilden von Objektartenkatalogen.
 In Datacat wird zwischen Fachmodellen, Gruppen, Klassen, Merkmalsgruppen, Merkmalen, Größen, Maßeinheiten und Werten unterschieden. In derselben Reihenfolge werden diese hierarchischen Daten miteinander verknüpft. Eine Ausnahme ist, dass Merkmale neben den Merkmalsgruppen auch direkt der Klasse zugeordnet werden können. 
 
-2.	Daten anzeigen und suchen
+## 2.	Daten anzeigen und suchen
 
 Nach dem Klicken auf das Menüsymbol in der linken oberen Ecke, öffnet sich das Hauptmenü von Datacat. Unter der Kategorie „Katalog durchsuchen“ werden alle Fachmodelle mit den zugehörigen Elementen dargestellt. Einem Fachmodell muss mindestens eine Gruppe zugewiesen werden, um in dieser Baumansicht dargestellt zu werden.
 Durch Klicken auf das Dreieck vor dem Element, werden alle mit dem Element verknüpften Elemente sichtbar. Ein höhergeordnetes Element steht weiter links.
@@ -16,7 +16,7 @@ Im Hauptmenü gibt es für jede Elementart eine Kategorie (/…). In jeder diese
 In den „Untermenüs von Datacat“ kann man nach Klicken auf die jeweilige Elementart die Suchfunktion nach Elementart ausführen.
 Nachdem man auf ein Element geklickt hat, wird das Formular zu diesem Element angezeigt, indem die verlinkten Elemente und alle Informationen über das Element zu finden sind. 
 
-3.	Eingeben und ändern von Daten
+## 3.	Eingeben und ändern von Daten
 
 Das Eingeben und Ändern von Daten ist nur möglich, wenn in dem oberen Menü vor dem Benutzernamen ein Symbol mit einem Hacken abgebildet ist.
 Im oberen Menü neben der Suchleiste können Fachmodelle, Gruppen, Merkmalsgruppen, Merkmale, Größen, Maßeinheiten oder Werte erstellt werden. Dabei muss zunächst auf das Dreieck geklickt werden. In der sich öffnenden Liste muss die zu erstellende Elementart ausgewählt werden.
