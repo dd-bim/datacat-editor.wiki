@@ -1,6 +1,6 @@
 # Anleitung Datacat
 
-
+![Hallo](https://github.com/dd-bim/datacat-editor/blob/master/pics/Test_Wiki.PNG)
 ## 1.	Allgemeines
  
 Datacat dient zum strukturierten Abbilden von Objektartenkatalogen.
