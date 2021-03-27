@@ -19,7 +19,7 @@ Nachdem man auf ein Element geklickt hat, wird das Formular zu diesem Element an
 
 ## 3.	Eingeben und ändern von Daten
 
-Das Eingeben und Ändern von Daten ist nur möglich, wenn in dem oberen Menü vor dem Benutzernamen ein Symbol mit einem Hacken abgebildet ist.
+Das Eingeben und Ändern von Daten ist nur möglich, wenn in dem oberen Menü vor dem Benutzernamen ein Symbol mit einem Haken abgebildet ist.
 
 Im oberen Menü neben der Suchleiste können Fachmodelle, Gruppen, Merkmalsgruppen, Merkmale, Größen, Maßeinheiten oder Werte erstellt werden. Dabei muss zunächst auf das Dreieck geklickt werden. In der sich öffnenden Liste muss die zu erstellende Elementart ausgewählt werden.
 In dem sich öffnenden Fenster muss der **Name** eingegeben werden. **Beschreibung, Versions ID** und **Versions date** sind optional anzugeben. Auf die Eingabe einer **ID** wird in der Regel verzichtet. 
