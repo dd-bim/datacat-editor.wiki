@@ -4,7 +4,7 @@
  
 Datacat dient zum strukturierten Abbilden von Objektartenkatalogen.
 
-In Datacat wird zwischen **Fachmodellen ![](https://github.com/dd-bim/datacat-editor/blob/master/pics/Fachmodell.png), Gruppen ![](https://github.com/dd-bim/datacat-editor/blob/master/pics/Gruppe.png), Klassen ![](https://github.com/dd-bim/datacat-editor/blob/master/pics/Klasse.png), Merkmalsgruppen, Merkmalen, Größen, Maßeinheiten** und **Werten** unterschieden. In derselben Reihenfolge werden diese hierarchischen Daten miteinander verknüpft. Eine Ausnahme ist, dass Merkmale neben den Merkmalsgruppen auch direkt der Klasse zugeordnet werden können. 
+In Datacat wird zwischen **Fachmodellen ![](https://github.com/dd-bim/datacat-editor/blob/master/pics/Fachmodell.png), Gruppen ![](https://github.com/dd-bim/datacat-editor/blob/master/pics/Gruppe.png), Klassen ![](https://github.com/dd-bim/datacat-editor/blob/master/pics/Klasse.png), Merkmalsgruppen ![](https://github.com/dd-bim/datacat-editor/blob/master/pics/Merkmalsgruppe.png), Merkmalen ![](https://github.com/dd-bim/datacat-editor/blob/master/pics/Merkmal.png), Größen ![](https://github.com/dd-bim/datacat-editor/blob/master/pics/Groesse.png), Maßeinheiten** und **Werten ![](https://github.com/dd-bim/datacat-editor/blob/master/pics/Wert.png)** unterschieden. In derselben Reihenfolge werden diese hierarchischen Daten miteinander verknüpft. Eine Ausnahme ist, dass Merkmale neben den Merkmalsgruppen auch direkt der Klasse zugeordnet werden können. 
 
 ## 2.	Daten anzeigen und suchen
 
