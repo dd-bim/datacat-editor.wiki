@@ -21,7 +21,7 @@ Nachdem man auf ein Element geklickt hat, wird das Formular zu diesem Element an
 
 Das Eingeben und Ändern von Daten ist nur möglich, wenn in dem oberen Menü vor dem Benutzernamen ein Symbol mit einem Haken abgebildet ist.
 
-Im oberen Menü neben der Suchleiste können Fachmodelle, Gruppen, Merkmalsgruppen, Merkmale, Größen, Maßeinheiten oder Werte erstellt werden. Dabei muss zunächst auf das Dreieck geklickt werden. In der sich öffnenden Liste muss die zu erstellende Elementart ausgewählt werden.
+Im oberen Menü neben der Suchleiste können Fachmodelle, Gruppen, Merkmalsgruppen, Merkmale, Größen, Maßeinheiten oder Werte erstellt werden. Dabei muss zunächst auf das Dreieck ![](https://github.com/dd-bim/datacat-editor/blob/master/pics/Elemente_erstellen.png) geklickt werden. In der sich öffnenden Liste muss die zu erstellende Elementart ausgewählt werden.
 In dem sich öffnenden Fenster muss der **Name** eingegeben werden. **Beschreibung, Versions ID** und **Versions date** sind optional anzugeben. Auf die Eingabe einer **ID** wird in der Regel verzichtet. 
 Das neu erstellte Element besitzt noch keinen Bezug zu anderen Elementen und wird deshalb in der Baumansicht unter „Katalog durchsuchen“ noch nicht dargestellt. 
 
