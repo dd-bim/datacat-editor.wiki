@@ -4,7 +4,7 @@
  
 Datacat dient zum strukturierten Abbilden von Objektartenkatalogen.
 
-In Datacat wird zwischen **Fachmodellen, Gruppen, Klassen, Merkmalsgruppen, Merkmalen, Größen, Maßeinheiten** und **Werten** unterschieden. In derselben Reihenfolge werden diese hierarchischen Daten miteinander verknüpft. Eine Ausnahme ist, dass Merkmale neben den Merkmalsgruppen auch direkt der Klasse zugeordnet werden können. 
+In Datacat wird zwischen **Fachmodellen!![](https://github.com/dd-bim/datacat-editor/blob/master/pics/Fachmodell.png), Gruppen, Klassen, Merkmalsgruppen, Merkmalen, Größen, Maßeinheiten** und **Werten** unterschieden. In derselben Reihenfolge werden diese hierarchischen Daten miteinander verknüpft. Eine Ausnahme ist, dass Merkmale neben den Merkmalsgruppen auch direkt der Klasse zugeordnet werden können. 
 
 ## 2.	Daten anzeigen und suchen
 
