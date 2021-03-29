@@ -8,7 +8,7 @@ In Datacat wird zwischen **Fachmodellen ![](https://github.com/dd-bim/datacat-ed
 
 ## 2.	Daten anzeigen und suchen
 
-Nach dem Klicken auf das Menüsymbol ![](https://github.com/dd-bim/datacat-editor/blob/master/pics/Menusysmbol.png) in der linken oberen Ecke, öffnet sich das Hauptmenü von Datacat. Unter der Kategorie **_„Katalog durchsuchen“_** werden alle Fachmodelle mit den zugehörigen Elementen dargestellt. Einem Fachmodell muss mindestens eine Gruppe zugewiesen werden, um in dieser Baumansicht dargestellt zu werden.
+Nach dem Klicken auf das Menüsymbol ![](https://github.com/dd-bim/datacat-editor/blob/master/pics/menusymboll.png) in der linken oberen Ecke, öffnet sich das Hauptmenü von Datacat. Unter der Kategorie **_„Katalog durchsuchen“_** werden alle Fachmodelle mit den zugehörigen Elementen dargestellt. Einem Fachmodell muss mindestens eine Gruppe zugewiesen werden, um in dieser Baumansicht dargestellt zu werden.
 Durch Klicken auf das Dreieck vor dem Element, werden alle mit dem Element verknüpften Elemente sichtbar. Ein höhergeordnetes Element steht weiter links.
 Bei den Werten gibt es eine Ausnahme in der Ansicht, hierbei werden alle möglichen Werte normal unter der Größe dargestellt. Alle tatsächlich für die Klasse exerzierenden Werte werden mit geringerem Abstand unter den möglichen Werten dargestellt.
 
