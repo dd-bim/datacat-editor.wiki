@@ -1,4 +1,3 @@
-# Leitfaden zur lokalen Installation der datacat API und des datacat editors für die Entwicklung unter Windows
 
 Damit die beiden Komponenten gegenseitig getestet und gemeinsam weiterentwickelt werden können, lassen sie sich miteinander verbinden. Die folgenden Hinweise helfen bei der Verknüfung währen der Entwicklung. 
 
