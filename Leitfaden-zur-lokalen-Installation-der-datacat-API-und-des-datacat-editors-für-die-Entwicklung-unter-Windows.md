@@ -1,4 +1,6 @@
 
+# Leitfaden zur lokalen Installation
+
 Damit die beiden Komponenten gegenseitig getestet und gemeinsam weiterentwickelt werden können, lassen sie sich miteinander verbinden. Die folgenden Hinweise helfen bei der Verknüpfung währen der Entwicklung. 
 
 empfohlene IDE: Visual Studio Code (VSC)  
@@ -10,7 +12,7 @@ empfohlene IDE: Visual Studio Code (VSC)
 
 für die Entwicklung installiert werden muss ebenfalls:
 - [Docker for Windows](https://www.docker.com/products/docker-desktop)
-- [JDK 15 / 15.0.1 / 15.0.2](https://jdk.java.net/archive/)
+- [JDK 21](https://jdk.java.net/archive/)
 - [Node.js](https://nodejs.org/en/)
 - [Maven](https://maven.apache.org/download.cgi)  
 
@@ -38,23 +40,9 @@ $ docker-compose up -d
 ```shell
 $ npm install
 ```
-3. package.json muss geändert werden:
-   - im abschnitt scripts müssen `start`, `build` und `test` wie folgt geändert werden:
-```shell
-"scripts": {
-    "start": "REACT_APP_VERSION=$npm_package_version react-scripts start",
-    "build": "REACT_APP_VERSION=$npm_package_version react-scripts build",
-    "test": "REACT_APP_VERSION=$npm_package_version react-scripts test",
-```
-zu
-```shell
-"scripts": {
-    "start": "react-scripts start --REACT_APP_VERSION=$npm_package_version",
-    "build": "react-scripts build --REACT_APP_VERSION=$npm_package_version",
-    "test": "react-scripts test --REACT_APP_VERSION=$npm_package_version",
-```
-4. in der .env-Datei wird die Variable `REACT_APP_API=http://localhost:8080/graphql` hinzugefügt, welche die Verbindung zur API über den Port 8080 regelt
-5. starten des Editors
+1. in der .env-Datei wird die Variable `VITE_API_URL=http://localhost:8080/graphql` nach Bedarf angepasst. Diese regelt die Verbindung zur API über den Port 8080 
+   
+2. starten des Editors
 ```shell
 $ npm start
 ```
