@@ -52,4 +52,4 @@ Das Tool implementiert die IDS Version 1.0 und biete verschiedene Facetten für 
 ![](https://github.com/dd-bim/datacat-editor/blob/master/pics/ids.png)
 
 ## 8. lokale Installation
-[Lokale Installation](Leitfaden-zur-lokalen-Installation-der-datacat-API-und-des-datacat-editors-für-die-Entwicklung-unter-Windows.md)
+[Lokale Installation](https://github.com/dd-bim/datacat-editor/wiki/Leitfaden-zur-lokalen-Installation-der-datacat-API-und-des-datacat-editors-für-die-Entwicklung-unter-Windows)
