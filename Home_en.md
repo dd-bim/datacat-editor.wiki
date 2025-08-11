@@ -50,4 +50,4 @@ The tool implements IDS Version 1.0 and offers various facets for creating requi
 ![](https://github.com/dd-bim/datacat-editor/blob/master/pics/ids.png)
 
 ## local installation
-[local installation](Guided_Installation_en.md)
+[local installation](https://github.com/dd-bim/datacat-editor/wiki/Guided_Installation_en)
